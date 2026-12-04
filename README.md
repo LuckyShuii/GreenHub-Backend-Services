@@ -149,6 +149,25 @@ mise à jour automatique ni de gestion des doublons : ne pas rejouer ce fichier
 sur une base déjà alimentée. Ne pas supprimer un volume existant pour charger
 ce catalogue, car cela effacerait ses données.
 
+Dans les chaînes SQL, une apostrophe s'écrit `''` pour enregistrer une seule
+apostrophe. L'ancien conseil sur le carton de pizza utilisait `''''`, ce qui
+affichait deux apostrophes. Le fichier initial est corrigé ; pour une base déjà
+alimentée, exécuter le SQL suivant via `psql` sans rejouer les `INSERT` :
+
+```sql
+UPDATE answers
+SET comment = replace(comment, chr(39) || chr(39), chr(39))
+WHERE id IN (
+    '47524841-0000-4000-8000-000000000021',
+    '47524841-0000-4000-8000-000000000022',
+    '47524841-0000-4000-8000-000000000023'
+)
+AND position(chr(39) || chr(39) in comment) > 0;
+```
+
+Cette correction est rejouable et conserve les réponses des utilisateurs
+ainsi que leurs points.
+
 Les annotations de liens et de navigation du document ne sont pas incluses.
 
 ## Hors périmètre de ce squelette

@@ -54,7 +54,7 @@ VALUES
         '**Bac jaune**, comme tout carton',
         false,
         0,
-        'Carton pizza souillé → poubelle noire — Erreur fréquente. Le carton imprégné de gras n''''est pas recyclable. Si seule la moitié est souillée, déchirer le carton : la partie propre dans le jaune, la partie grasse dans le noir.'
+        'Carton pizza souillé → poubelle noire — Erreur fréquente. Le carton imprégné de gras n''est pas recyclable. Si seule la moitié est souillée, déchirer le carton : la partie propre dans le jaune, la partie grasse dans le noir.'
     ),
     (
         '47524841-0000-4000-8000-000000000022',
@@ -62,7 +62,7 @@ VALUES
         '**Poubelle noire**',
         true,
         10,
-        'Carton pizza souillé → poubelle noire — Erreur fréquente. Le carton imprégné de gras n''''est pas recyclable. Si seule la moitié est souillée, déchirer le carton : la partie propre dans le jaune, la partie grasse dans le noir.'
+        'Carton pizza souillé → poubelle noire — Erreur fréquente. Le carton imprégné de gras n''est pas recyclable. Si seule la moitié est souillée, déchirer le carton : la partie propre dans le jaune, la partie grasse dans le noir.'
     ),
     (
         '47524841-0000-4000-8000-000000000023',
@@ -70,7 +70,7 @@ VALUES
         '**Compost**',
         false,
         0,
-        'Carton pizza souillé → poubelle noire — Erreur fréquente. Le carton imprégné de gras n''''est pas recyclable. Si seule la moitié est souillée, déchirer le carton : la partie propre dans le jaune, la partie grasse dans le noir.'
+        'Carton pizza souillé → poubelle noire — Erreur fréquente. Le carton imprégné de gras n''est pas recyclable. Si seule la moitié est souillée, déchirer le carton : la partie propre dans le jaune, la partie grasse dans le noir.'
     );
 
 -- Q3. À Paris, où jeter un journal ou un prospectus publicitaire ?
